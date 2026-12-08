@@ -1,2 +1,1 @@
-# football-live
-Football scores and standings dashboard
+Independent football dashboard; fetches publicly accessible ESPN soccer endpoints in the browser, with refresh and failure states. Data may be delayed or unavailable. No streaming. Team/player stats links point to ESPN.
